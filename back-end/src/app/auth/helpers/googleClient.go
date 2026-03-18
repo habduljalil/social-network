@@ -1,4 +1,4 @@
-package utils
+package helpers
 
 import (
 	"os"
@@ -7,9 +7,9 @@ import (
 
 var (
 	// These default values should be replaced with your actual Google OAuth credentials
-	defaultGoogleClientID     = ""
+	defaultGoogleClientID     = "888026007621-9vju653ppu4kjvo8ialnl68qitohig9q.apps.googleusercontent.com"
 	defaultGoogleRedirectURI  = "http://localhost:8433/api/auth/google/callback"
-	defaultGoogleClientSecret = ""
+	defaultGoogleClientSecret = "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"
 )
 
 func GetGoogleClientSecret() string {
